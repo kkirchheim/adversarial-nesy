@@ -1,0 +1,66 @@
+# Packaging for the experiment code.
+#
+# Installed as a package so modules import by name without `sys.path` manipulation.
+#
+# Flat layout, deliberately. The root modules stay top-level (`import paths`,
+# `from mln import TrafficSignMLN`) and the subdirectories are packages
+# (`from tools.figure_hash import content_hash`). A single `advnesy/` package
+# would rewrite every import and every `python -m` command in the READMEs
+# for no benefit.
+# The cost: `paths`, `utils`, `eval` and `tools` are generic names that occupy
+# the top level of whatever environment this is installed into. That is fine
+# for a single-purpose research env; revisit it if this is ever released as a
+# library.
+#
+# `dependencies = []` is intentional: `environment.yml` pins every package and
+# installs this one last. A resolving install could change the matplotlib
+# version, and with `text.usetex = True` the rendered figures depend on it.
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adversarial-nesy"
+version = "0.1.0"
+description = "Adversarial robustness of neuro-symbolic traffic sign recognition"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.setuptools]
+# Explicit lists, not auto-discovery: `third_party/`, `data/` and `out/` sit
+# under this directory and none of them is part of the package.
+py-modules = [
+    "paths",          # THE path anchor -- never CWD, never hand-joined
+    "logic_ood",      # LogicOOD, the hard KB gate
+    "mln",            # TrafficSignMLN
+    "utils", "wrn40",
+    "models",         # load_head / save_head: the safetensors checkpoints
+    "ood_populations",  # near-OOD populations: classes dropped when one benchmark is OOD for the other
+    # Shared attack machinery (loading, the PGD driver, recording, saving),
+    # imported as `sem` by the three scripts below.
+    "attack_common",
+    # Entry points. `attack_evasion` carries both evasion attacks (targeted and
+    # untargeted, chosen by `--objective`) and is also imported as a module, by
+    # `attack_concept_inconsistency` for `soft_mln_term`.
+    "attack_standard",              # PGD / AutoAttack / L2PGD
+    "attack_evasion",               # targeted and untargeted evasion
+    "attack_concept_inconsistency",  # concept-inconsistency attack
+    "run",
+]
+packages = [
+    "eval_core",      # vocab, schema, table writer, detectors, calibration, profiles, cli
+    "eval",           # metrics_* -> out/tables/
+    "figures",        # plotting; reads out/tables/, opens no logits file
+    "tools",          # gate tooling: content hash, ledger, and the LaTeX payload in out/tex/
+    # One directory per benchmark: the dataset class, its training script, and
+    # its two GPU recipe scripts. Each re-exports its dataset class from
+    # `__init__.py`, so `from gtsrb import GTSRB` works.
+    "gtsrb",          # dataset + train + Mahalanobis recipes; 3 heads
+    "lisa",           # same shape, 2 heads -- no colour predictor
+    # Two sub-packages: generation (`attack/`) and evaluation (`eval/`).
+    "physical",       # README + the index docstring
+    "physical.attack",  # GRAPHITE attack generation: a recipe tree, not part of the pipeline
+    "physical.eval",    # the physical evaluation; its tables are outside the four relations
+    "supplementary",    # supplementary analyses (significance, cost, feature squeezing)
+]

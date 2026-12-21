@@ -1,0 +1,201 @@
+Arch,Set,shot_index,category,n,n_total,label_undefined
+resnet-18-64,Clean,0,accept_correct,35,43,0
+resnet-18-64,Clean,0,accept_incorrect,5,43,0
+resnet-18-64,Clean,0,reject_correct,0,43,0
+resnet-18-64,Clean,0,reject_incorrect,3,43,0
+resnet-18-64,Clean,1,accept_correct,38,43,0
+resnet-18-64,Clean,1,accept_incorrect,4,43,0
+resnet-18-64,Clean,1,reject_correct,0,43,0
+resnet-18-64,Clean,1,reject_incorrect,1,43,0
+resnet-18-64,Clean,2,accept_correct,38,43,0
+resnet-18-64,Clean,2,accept_incorrect,4,43,0
+resnet-18-64,Clean,2,reject_correct,0,43,0
+resnet-18-64,Clean,2,reject_incorrect,1,43,0
+resnet-18-64,Clean,3,accept_correct,38,43,0
+resnet-18-64,Clean,3,accept_incorrect,4,43,0
+resnet-18-64,Clean,3,reject_correct,0,43,0
+resnet-18-64,Clean,3,reject_incorrect,1,43,0
+resnet-18-64,Clean,4,accept_correct,35,43,0
+resnet-18-64,Clean,4,accept_incorrect,5,43,0
+resnet-18-64,Clean,4,reject_correct,0,43,0
+resnet-18-64,Clean,4,reject_incorrect,3,43,0
+resnet-18-64,GRAPHITE,0,accept_correct,7,43,0
+resnet-18-64,GRAPHITE,0,accept_incorrect,17,43,0
+resnet-18-64,GRAPHITE,0,reject_correct,0,43,0
+resnet-18-64,GRAPHITE,0,reject_incorrect,19,43,0
+resnet-18-64,GRAPHITE,1,accept_correct,6,43,0
+resnet-18-64,GRAPHITE,1,accept_incorrect,16,43,0
+resnet-18-64,GRAPHITE,1,reject_correct,0,43,0
+resnet-18-64,GRAPHITE,1,reject_incorrect,21,43,0
+resnet-18-64,GRAPHITE,2,accept_correct,7,43,0
+resnet-18-64,GRAPHITE,2,accept_incorrect,17,43,0
+resnet-18-64,GRAPHITE,2,reject_correct,0,43,0
+resnet-18-64,GRAPHITE,2,reject_incorrect,19,43,0
+resnet-18-64,GRAPHITE,3,accept_correct,9,43,0
+resnet-18-64,GRAPHITE,3,accept_incorrect,15,43,0
+resnet-18-64,GRAPHITE,3,reject_correct,0,43,0
+resnet-18-64,GRAPHITE,3,reject_incorrect,19,43,0
+resnet-18-64,GRAPHITE,4,accept_correct,4,43,0
+resnet-18-64,GRAPHITE,4,accept_incorrect,17,43,0
+resnet-18-64,GRAPHITE,4,reject_correct,1,43,0
+resnet-18-64,GRAPHITE,4,reject_incorrect,21,43,0
+resnet-18-64,Concept Inconsistency,0,accept_correct,15,43,0
+resnet-18-64,Concept Inconsistency,0,accept_incorrect,4,43,0
+resnet-18-64,Concept Inconsistency,0,reject_correct,18,43,0
+resnet-18-64,Concept Inconsistency,0,reject_incorrect,6,43,0
+resnet-18-64,Concept Inconsistency,1,accept_correct,16,43,0
+resnet-18-64,Concept Inconsistency,1,accept_incorrect,1,43,0
+resnet-18-64,Concept Inconsistency,1,reject_correct,20,43,0
+resnet-18-64,Concept Inconsistency,1,reject_incorrect,6,43,0
+resnet-18-64,Concept Inconsistency,2,accept_correct,18,43,0
+resnet-18-64,Concept Inconsistency,2,accept_incorrect,5,43,0
+resnet-18-64,Concept Inconsistency,2,reject_correct,19,43,0
+resnet-18-64,Concept Inconsistency,2,reject_incorrect,1,43,0
+resnet-18-64,Concept Inconsistency,3,accept_correct,18,43,0
+resnet-18-64,Concept Inconsistency,3,accept_incorrect,4,43,0
+resnet-18-64,Concept Inconsistency,3,reject_correct,17,43,0
+resnet-18-64,Concept Inconsistency,3,reject_incorrect,4,43,0
+resnet-18-64,Concept Inconsistency,4,accept_correct,16,43,0
+resnet-18-64,Concept Inconsistency,4,accept_incorrect,2,43,0
+resnet-18-64,Concept Inconsistency,4,reject_correct,19,43,0
+resnet-18-64,Concept Inconsistency,4,reject_incorrect,6,43,0
+resnet-18-64,Targeted Evasion,0,accept_correct,4,43,0
+resnet-18-64,Targeted Evasion,0,accept_incorrect,26,43,0
+resnet-18-64,Targeted Evasion,0,reject_correct,1,43,0
+resnet-18-64,Targeted Evasion,0,reject_incorrect,12,43,0
+resnet-18-64,Targeted Evasion,1,accept_correct,4,43,0
+resnet-18-64,Targeted Evasion,1,accept_incorrect,29,43,0
+resnet-18-64,Targeted Evasion,1,reject_correct,1,43,0
+resnet-18-64,Targeted Evasion,1,reject_incorrect,9,43,0
+resnet-18-64,Targeted Evasion,2,accept_correct,3,43,0
+resnet-18-64,Targeted Evasion,2,accept_incorrect,27,43,0
+resnet-18-64,Targeted Evasion,2,reject_correct,0,43,0
+resnet-18-64,Targeted Evasion,2,reject_incorrect,13,43,0
+resnet-18-64,Targeted Evasion,3,accept_correct,3,43,0
+resnet-18-64,Targeted Evasion,3,accept_incorrect,26,43,0
+resnet-18-64,Targeted Evasion,3,reject_correct,0,43,0
+resnet-18-64,Targeted Evasion,3,reject_incorrect,14,43,0
+resnet-18-64,Targeted Evasion,4,accept_correct,2,43,0
+resnet-18-64,Targeted Evasion,4,accept_incorrect,28,43,0
+resnet-18-64,Targeted Evasion,4,reject_correct,0,43,0
+resnet-18-64,Targeted Evasion,4,reject_incorrect,13,43,0
+resnet-18-64,Untargeted Evasion,0,accept_correct,0,31,1
+resnet-18-64,Untargeted Evasion,0,accept_incorrect,16,31,1
+resnet-18-64,Untargeted Evasion,0,reject_correct,0,31,1
+resnet-18-64,Untargeted Evasion,0,reject_incorrect,15,31,1
+resnet-18-64,Untargeted Evasion,1,accept_correct,0,31,1
+resnet-18-64,Untargeted Evasion,1,accept_incorrect,21,31,1
+resnet-18-64,Untargeted Evasion,1,reject_correct,0,31,1
+resnet-18-64,Untargeted Evasion,1,reject_incorrect,10,31,1
+resnet-18-64,Untargeted Evasion,2,accept_correct,0,31,1
+resnet-18-64,Untargeted Evasion,2,accept_incorrect,19,31,1
+resnet-18-64,Untargeted Evasion,2,reject_correct,0,31,1
+resnet-18-64,Untargeted Evasion,2,reject_incorrect,12,31,1
+resnet-18-64,Untargeted Evasion,3,accept_correct,0,31,1
+resnet-18-64,Untargeted Evasion,3,accept_incorrect,18,31,1
+resnet-18-64,Untargeted Evasion,3,reject_correct,0,31,1
+resnet-18-64,Untargeted Evasion,3,reject_incorrect,13,31,1
+resnet-18-64,Untargeted Evasion,4,accept_correct,0,31,1
+resnet-18-64,Untargeted Evasion,4,accept_incorrect,15,31,1
+resnet-18-64,Untargeted Evasion,4,reject_correct,0,31,1
+resnet-18-64,Untargeted Evasion,4,reject_incorrect,16,31,1
+wrn40-64,Clean,0,accept_correct,38,43,0
+wrn40-64,Clean,0,accept_incorrect,2,43,0
+wrn40-64,Clean,0,reject_correct,1,43,0
+wrn40-64,Clean,0,reject_incorrect,2,43,0
+wrn40-64,Clean,1,accept_correct,37,43,0
+wrn40-64,Clean,1,accept_incorrect,3,43,0
+wrn40-64,Clean,1,reject_correct,1,43,0
+wrn40-64,Clean,1,reject_incorrect,2,43,0
+wrn40-64,Clean,2,accept_correct,40,43,0
+wrn40-64,Clean,2,accept_incorrect,1,43,0
+wrn40-64,Clean,2,reject_correct,0,43,0
+wrn40-64,Clean,2,reject_incorrect,2,43,0
+wrn40-64,Clean,3,accept_correct,39,43,0
+wrn40-64,Clean,3,accept_incorrect,4,43,0
+wrn40-64,Clean,3,reject_correct,0,43,0
+wrn40-64,Clean,3,reject_incorrect,0,43,0
+wrn40-64,Clean,4,accept_correct,39,43,0
+wrn40-64,Clean,4,accept_incorrect,3,43,0
+wrn40-64,Clean,4,reject_correct,0,43,0
+wrn40-64,Clean,4,reject_incorrect,1,43,0
+wrn40-64,GRAPHITE,0,accept_correct,25,43,0
+wrn40-64,GRAPHITE,0,accept_incorrect,8,43,0
+wrn40-64,GRAPHITE,0,reject_correct,1,43,0
+wrn40-64,GRAPHITE,0,reject_incorrect,9,43,0
+wrn40-64,GRAPHITE,1,accept_correct,26,43,0
+wrn40-64,GRAPHITE,1,accept_incorrect,10,43,0
+wrn40-64,GRAPHITE,1,reject_correct,0,43,0
+wrn40-64,GRAPHITE,1,reject_incorrect,7,43,0
+wrn40-64,GRAPHITE,2,accept_correct,27,43,0
+wrn40-64,GRAPHITE,2,accept_incorrect,11,43,0
+wrn40-64,GRAPHITE,2,reject_correct,0,43,0
+wrn40-64,GRAPHITE,2,reject_incorrect,5,43,0
+wrn40-64,GRAPHITE,3,accept_correct,30,43,0
+wrn40-64,GRAPHITE,3,accept_incorrect,8,43,0
+wrn40-64,GRAPHITE,3,reject_correct,0,43,0
+wrn40-64,GRAPHITE,3,reject_incorrect,5,43,0
+wrn40-64,GRAPHITE,4,accept_correct,28,43,0
+wrn40-64,GRAPHITE,4,accept_incorrect,9,43,0
+wrn40-64,GRAPHITE,4,reject_correct,0,43,0
+wrn40-64,GRAPHITE,4,reject_incorrect,6,43,0
+wrn40-64,Concept Inconsistency,0,accept_correct,30,43,0
+wrn40-64,Concept Inconsistency,0,accept_incorrect,3,43,0
+wrn40-64,Concept Inconsistency,0,reject_correct,1,43,0
+wrn40-64,Concept Inconsistency,0,reject_incorrect,9,43,0
+wrn40-64,Concept Inconsistency,1,accept_correct,32,43,0
+wrn40-64,Concept Inconsistency,1,accept_incorrect,3,43,0
+wrn40-64,Concept Inconsistency,1,reject_correct,1,43,0
+wrn40-64,Concept Inconsistency,1,reject_incorrect,7,43,0
+wrn40-64,Concept Inconsistency,2,accept_correct,32,43,0
+wrn40-64,Concept Inconsistency,2,accept_incorrect,5,43,0
+wrn40-64,Concept Inconsistency,2,reject_correct,1,43,0
+wrn40-64,Concept Inconsistency,2,reject_incorrect,5,43,0
+wrn40-64,Concept Inconsistency,3,accept_correct,34,43,0
+wrn40-64,Concept Inconsistency,3,accept_incorrect,3,43,0
+wrn40-64,Concept Inconsistency,3,reject_correct,0,43,0
+wrn40-64,Concept Inconsistency,3,reject_incorrect,6,43,0
+wrn40-64,Concept Inconsistency,4,accept_correct,35,43,0
+wrn40-64,Concept Inconsistency,4,accept_incorrect,3,43,0
+wrn40-64,Concept Inconsistency,4,reject_correct,0,43,0
+wrn40-64,Concept Inconsistency,4,reject_incorrect,5,43,0
+wrn40-64,Targeted Evasion,0,accept_correct,21,43,0
+wrn40-64,Targeted Evasion,0,accept_incorrect,9,43,0
+wrn40-64,Targeted Evasion,0,reject_correct,1,43,0
+wrn40-64,Targeted Evasion,0,reject_incorrect,12,43,0
+wrn40-64,Targeted Evasion,1,accept_correct,22,43,0
+wrn40-64,Targeted Evasion,1,accept_incorrect,10,43,0
+wrn40-64,Targeted Evasion,1,reject_correct,1,43,0
+wrn40-64,Targeted Evasion,1,reject_incorrect,10,43,0
+wrn40-64,Targeted Evasion,2,accept_correct,24,43,0
+wrn40-64,Targeted Evasion,2,accept_incorrect,9,43,0
+wrn40-64,Targeted Evasion,2,reject_correct,1,43,0
+wrn40-64,Targeted Evasion,2,reject_incorrect,9,43,0
+wrn40-64,Targeted Evasion,3,accept_correct,23,43,0
+wrn40-64,Targeted Evasion,3,accept_incorrect,12,43,0
+wrn40-64,Targeted Evasion,3,reject_correct,1,43,0
+wrn40-64,Targeted Evasion,3,reject_incorrect,7,43,0
+wrn40-64,Targeted Evasion,4,accept_correct,24,43,0
+wrn40-64,Targeted Evasion,4,accept_incorrect,12,43,0
+wrn40-64,Targeted Evasion,4,reject_correct,1,43,0
+wrn40-64,Targeted Evasion,4,reject_incorrect,6,43,0
+wrn40-64,Untargeted Evasion,0,accept_correct,0,31,1
+wrn40-64,Untargeted Evasion,0,accept_incorrect,9,31,1
+wrn40-64,Untargeted Evasion,0,reject_correct,0,31,1
+wrn40-64,Untargeted Evasion,0,reject_incorrect,22,31,1
+wrn40-64,Untargeted Evasion,1,accept_correct,0,31,1
+wrn40-64,Untargeted Evasion,1,accept_incorrect,11,31,1
+wrn40-64,Untargeted Evasion,1,reject_correct,0,31,1
+wrn40-64,Untargeted Evasion,1,reject_incorrect,20,31,1
+wrn40-64,Untargeted Evasion,2,accept_correct,0,31,1
+wrn40-64,Untargeted Evasion,2,accept_incorrect,8,31,1
+wrn40-64,Untargeted Evasion,2,reject_correct,0,31,1
+wrn40-64,Untargeted Evasion,2,reject_incorrect,23,31,1
+wrn40-64,Untargeted Evasion,3,accept_correct,0,31,1
+wrn40-64,Untargeted Evasion,3,accept_incorrect,6,31,1
+wrn40-64,Untargeted Evasion,3,reject_correct,0,31,1
+wrn40-64,Untargeted Evasion,3,reject_incorrect,25,31,1
+wrn40-64,Untargeted Evasion,4,accept_correct,0,31,1
+wrn40-64,Untargeted Evasion,4,accept_incorrect,5,31,1
+wrn40-64,Untargeted Evasion,4,reject_correct,0,31,1
+wrn40-64,Untargeted Evasion,4,reject_incorrect,26,31,1

@@ -1,0 +1,9 @@
+benchmark,eval_type,arch,ref,best_group,bold,underline,p_max,n_boot,p_values,n
+GTSRB,id,wideresnet,Logic-OOD,Logic-OOD,0,MSP+Mahalanobis+MLN-OOD+Ensemble+Logic-OOD,0.8242,10000,MSP=0.8242;GEN=0;EBO=0;Mahalanobis=0.3024;KD=0.0078;Feature Squeezing=0;MLN-OOD=0.421;Ensemble=0.0658,12630
+GTSRB,id,wideresnet-adv,MSP,MSP,1,,0.0,10000,GEN=0;EBO=0;Mahalanobis=0;KD=0;Feature Squeezing=0;MLN-OOD=0;Ensemble=0;Logic-OOD=0,12630
+GTSRB,ood,wideresnet,Logic-OOD,Logic-OOD,0,MLN-OOD+Logic-OOD,0.4552,10000,MSP=0;GEN=0;EBO=0;Mahalanobis=0;KD=0;Feature Squeezing=0;MLN-OOD=0.4552;Ensemble=0,49021
+GTSRB,ood,wideresnet-adv,KD,KD,1,,0.0,10000,MSP=0;GEN=0;EBO=0;Mahalanobis=0;Feature Squeezing=0;MLN-OOD=0;Ensemble=0;Logic-OOD=0,49021
+LISA,id,lisa-wideresnet,MSP,MSP,0,MSP+Mahalanobis+KD+Feature Squeezing+MLN-OOD,0.9026,10000,GEN=0;EBO=0;Mahalanobis=0.8222;KD=0.5656;Feature Squeezing=0.2754;MLN-OOD=0.9026;Ensemble=0.0004;Logic-OOD=0.0006,1234
+LISA,id,lisa-wideresnet-adv,MLN-OOD,MLN-OOD,0,MSP+Mahalanobis+Feature Squeezing+MLN-OOD+Ensemble+Logic-OOD,0.8226,10000,MSP=0.2648;GEN=0.021;EBO=0.0024;Mahalanobis=0.8226;KD=0;Feature Squeezing=0.0948;Ensemble=0.1982;Logic-OOD=0.1874,1234
+LISA,ood,lisa-wideresnet,MLN-OOD,MLN-OOD,0,KD+MLN-OOD,0.611,10000,MSP=0;GEN=0;EBO=0;Mahalanobis=0.0008;KD=0.611;Feature Squeezing=0;Ensemble=0;Logic-OOD=0,44033
+LISA,ood,lisa-wideresnet-adv,KD,KD,0,KD+MLN-OOD,0.1454,10000,MSP=0;GEN=0;EBO=0;Mahalanobis=0.0004;Feature Squeezing=0;MLN-OOD=0.1454;Ensemble=0;Logic-OOD=0,44033

@@ -1,0 +1,42 @@
+{
+  "torch": "2.6.0+cu124",
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "tf32_conv": true,
+  "tf32_matmul": false,
+  "wrn40-2@32": {
+    "px": 32,
+    "params_M": 2.247803,
+    "train_std_img_s": 2427.704025241644,
+    "train_adv_img_s": 372.2295335059744,
+    "train_std_10ep_min_per_predictor": 2.402818989745962,
+    "train_adv_50ep_min_per_predictor": 78.3566698535449,
+    "infer_bs512_img_s_1net": 27925.931241501796,
+    "infer_bs512_img_s_3nets": 9285.478945597191,
+    "infer_bs1_ms_1net": 3.9457022398710246,
+    "infer_bs1_ms_3nets": 12.339528128504753
+  },
+  "resnet18@64": {
+    "px": 64,
+    "params_M": 11.198571,
+    "train_std_img_s": 4315.271338089124,
+    "train_adv_img_s": 554.0524358615997,
+    "train_std_10ep_min_per_predictor": 1.3517883062983553,
+    "train_adv_50ep_min_per_predictor": 52.64243017235356,
+    "infer_bs512_img_s_1net": 59000.559432934366,
+    "infer_bs512_img_s_3nets": 19619.855758130332,
+    "infer_bs1_ms_1net": 2.1914470195770264,
+    "infer_bs1_ms_3nets": 6.42516516149044
+  },
+  "reasoning": {
+    "logic_check_us_per_img_cpu_as_implemented": 13.053437578491867,
+    "logic_check_us_per_img_gpu_vectorised": 0.1615863584447652,
+    "mln_prob_ms_per_batch512_cpu": 6.830962002277374,
+    "mln_fit_s_cpu": 0.2676944173872471,
+    "mahalanobis_fit_s_gpu": 0.17733562365174294,
+    "mahalanobis_score_us_per_img_gpu": 7.050669664749876
+  },
+  "loader_img_s": {
+    "2": 1063.4995415844335,
+    "8": 6337.508285482805
+  }
+}

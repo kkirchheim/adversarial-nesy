@@ -1,0 +1,13 @@
+attack,epsilon,ref,best_group,bold,underline,p_max,n_boot,p_values,n
+concept_inconsistency,0.005,MSP,MSP,0,MSP+Mahalanobis,0.4544,10000,Ensemble=0;Logic-OOD=0;Mahalanobis=0.4544;MLN-OOD=0;KD=0.0114;Feature Squeezing=0.0002,12630
+concept_inconsistency,0.02,Mahalanobis,Mahalanobis,0,MSP+Mahalanobis,0.7332,10000,MSP=0.7332;Ensemble=0;Logic-OOD=0;MLN-OOD=0;KD=0.0116;Feature Squeezing=0.0016,12630
+concept_inconsistency,0.04,MSP,MSP+Mahalanobis,0,MSP+Mahalanobis+KD,0.613,10000,Ensemble=0;Logic-OOD=0;Mahalanobis=0.613;MLN-OOD=0;KD=0.3994;Feature Squeezing=0.0004,12630
+pgd,0.005,MLN-OOD,MLN-OOD,0,MLN-OOD+Feature Squeezing,0.739,10000,MSP=0;Ensemble=0;Logic-OOD=0;Mahalanobis=0;KD=0;Feature Squeezing=0.739,12630
+pgd,0.02,MLN-OOD,MLN-OOD,1,,0.0,10000,MSP=0;Ensemble=0;Logic-OOD=0;Mahalanobis=0;KD=0;Feature Squeezing=0,12630
+pgd,0.04,MLN-OOD,MLN-OOD,1,,0.0,10000,MSP=0;Ensemble=0;Logic-OOD=0;Mahalanobis=0;KD=0;Feature Squeezing=0,12630
+targeted_evasion,0.005,Feature Squeezing,Feature Squeezing,1,,0.0,10000,MSP=0;Ensemble=0;Logic-OOD=0;Mahalanobis=0;MLN-OOD=0;KD=0,12630
+targeted_evasion,0.02,Mahalanobis,Mahalanobis,1,,0.0,10000,MSP=0;Ensemble=0;Logic-OOD=0;MLN-OOD=0;KD=0;Feature Squeezing=0,12630
+targeted_evasion,0.04,Mahalanobis,Mahalanobis,1,,0.0,10000,MSP=0;Ensemble=0;Logic-OOD=0;MLN-OOD=0;KD=0;Feature Squeezing=0,12630
+untargeted_evasion,0.005,Feature Squeezing,Feature Squeezing,0,Mahalanobis+MLN-OOD+KD+Feature Squeezing,0.4944,10000,MSP=0.0012;Ensemble=0.001;Logic-OOD=0.001;Mahalanobis=0.4734;MLN-OOD=0.4944;KD=0.079,12630
+untargeted_evasion,0.02,Feature Squeezing,Feature Squeezing,0,Mahalanobis+MLN-OOD+Feature Squeezing,0.0626,10000,MSP=0;Ensemble=0;Logic-OOD=0;Mahalanobis=0.0626;MLN-OOD=0.0626;KD=0.0046,12630
+untargeted_evasion,0.04,Mahalanobis,Mahalanobis+MLN-OOD,0,Mahalanobis+MLN-OOD+Feature Squeezing,1.0,10000,MSP=0;Ensemble=0;Logic-OOD=0;MLN-OOD=1;KD=0;Feature Squeezing=0.0722,12630

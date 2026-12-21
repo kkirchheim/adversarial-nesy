@@ -1,0 +1,36 @@
+# conda env create -f environment.yml
+#
+# The versions that produced the released tables and figures. The figures are drawn with
+# LaTeX text, so a LaTeX installation is needed as well. torch is the CUDA 12.6 build.
+name: adv-nesy
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - torch==2.6.0+cu126
+      - torchvision==0.21.0+cu126
+      - numpy==2.2.4
+      - pandas==2.2.3
+      - pyarrow==26.0.1
+      - safetensors==0.8.0
+      - scipy==1.15.2
+      - scikit-learn==1.9.1
+      - matplotlib==3.10.1
+      - seaborn==0.13.2
+      - tqdm==4.67.1
+      - pillow==11.1.0
+      - ipykernel==6.29.5
+      # development snapshot of pytorch-ood (0.5.0.dev0)
+      - pytorch-ood @ git+https://github.com/kkirchheim/pytorch-ood.git@cd5281a084473dc3f04c0ecf86c5b3d6b668561f
+      - gdown==6.1.0
+      - adversarial-robustness-toolbox==1.20.1
+      - kornia==0.8.3
+      - foolbox==3.3.4
+      - eagerpy==0.30.0
+      - autoattack @ git+https://github.com/fra31/auto-attack.git@a39220048b3c9f2cca9a4d3a54604793c68eca7e
+      - opencv-python-headless==5.0.0.93
+      # this repository, so modules import by name
+      - -e .

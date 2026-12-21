@@ -1,0 +1,15 @@
+# Downloaded data -- one root, see paths.py and the README's Downloads section.
+/data
+
+# Local copies of third-party source.
+third_party/
+
+# Python / notebook noise
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.ruff_cache/
+
+# Editor and tool local state
+.idea/
+.claude/

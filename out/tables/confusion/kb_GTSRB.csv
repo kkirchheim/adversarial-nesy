@@ -1,0 +1,1850 @@
+benchmark,true_class,true_name,pred_class,pred_name,kb_consistent_pair,producer
+GTSRB,0,speed limit 20,0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,0,speed limit 20,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,1,speed limit 30,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,2,speed limit 50,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,3,speed limit 60,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,4,speed limit 70,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,5,speed limit 80,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,6,restriction ends 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,32,restriction ends,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,41,restriction ends (overtaking),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,6,restriction ends 80,42,restriction ends (overtaking (trucks)),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,7,speed limit 100,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,8,speed limit 120,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,9,no overtaking,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,10,no overtaking (trucks),42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,11,priority at next intersection,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,12,priority road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,12,priority road,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,13,give way,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,13,give way,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,14,stop,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,14,stop,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,15,no traffic both ways,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,16,no trucks,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,0,speed limit 20,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,1,speed limit 30,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,2,speed limit 50,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,3,speed limit 60,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,4,speed limit 70,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,5,speed limit 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,7,speed limit 100,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,8,speed limit 120,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,9,no overtaking,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,10,no overtaking (trucks),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,15,no traffic both ways,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,16,no trucks,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,17,no entry,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,17,no entry,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,18,danger,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,19,bend left,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,20,bend right,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,21,bend,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,22,uneven road,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,23,slippery road,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,24,road narrows,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,25,construction,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,26,traffic signal,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,27,pedestrian crossing,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,28,school crossing,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,29,cycles crossing,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,30,snow,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,11,priority at next intersection,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,18,danger,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,19,bend left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,20,bend right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,21,bend,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,22,uneven road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,23,slippery road,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,24,road narrows,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,25,construction,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,26,traffic signal,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,27,pedestrian crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,28,school crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,29,cycles crossing,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,30,snow,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,31,animals,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,31,animals,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,6,restriction ends 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,32,restriction ends,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,41,restriction ends (overtaking),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,32,restriction ends,42,restriction ends (overtaking (trucks)),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,33,go right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,34,go left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,35,go straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,36,go right or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,37,go left or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,38,keep right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,39,keep left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,40,roundabout,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,33,go right,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,33,go right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,34,go left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,35,go straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,36,go right or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,37,go left or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,38,keep right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,39,keep left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,40,roundabout,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,34,go left,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,33,go right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,34,go left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,35,go straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,36,go right or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,37,go left or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,38,keep right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,39,keep left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,40,roundabout,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,35,go straight,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,33,go right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,34,go left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,35,go straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,36,go right or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,37,go left or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,38,keep right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,39,keep left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,40,roundabout,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,36,go right or straight,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,33,go right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,34,go left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,35,go straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,36,go right or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,37,go left or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,38,keep right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,39,keep left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,40,roundabout,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,37,go left or straight,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,33,go right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,34,go left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,35,go straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,36,go right or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,37,go left or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,38,keep right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,39,keep left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,40,roundabout,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,38,keep right,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,33,go right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,34,go left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,35,go straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,36,go right or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,37,go left or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,38,keep right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,39,keep left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,40,roundabout,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,39,keep left,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,6,restriction ends 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,32,restriction ends,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,33,go right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,34,go left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,35,go straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,36,go right or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,37,go left or straight,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,38,keep right,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,39,keep left,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,40,roundabout,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,41,restriction ends (overtaking),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,40,roundabout,42,restriction ends (overtaking (trucks)),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),6,restriction ends 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),32,restriction ends,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),41,restriction ends (overtaking),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,41,restriction ends (overtaking),42,restriction ends (overtaking (trucks)),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),0,speed limit 20,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),1,speed limit 30,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),2,speed limit 50,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),3,speed limit 60,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),4,speed limit 70,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),5,speed limit 80,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),6,restriction ends 80,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),7,speed limit 100,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),8,speed limit 120,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),9,no overtaking,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),10,no overtaking (trucks),0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),11,priority at next intersection,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),12,priority road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),13,give way,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),14,stop,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),15,no traffic both ways,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),16,no trucks,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),17,no entry,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),18,danger,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),19,bend left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),20,bend right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),21,bend,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),22,uneven road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),23,slippery road,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),24,road narrows,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),25,construction,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),26,traffic signal,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),27,pedestrian crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),28,school crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),29,cycles crossing,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),30,snow,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),31,animals,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),32,restriction ends,1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),33,go right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),34,go left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),35,go straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),36,go right or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),37,go left or straight,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),38,keep right,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),39,keep left,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),40,roundabout,0,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),41,restriction ends (overtaking),1,python -m eval.metrics_confusion --benchmark gtsrb
+GTSRB,42,restriction ends (overtaking (trucks)),42,restriction ends (overtaking (trucks)),1,python -m eval.metrics_confusion --benchmark gtsrb

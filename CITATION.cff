@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Code for Reasoning as Defense and Attack Surface: Neuro-Symbolic OOD Detection for Traffic Signs"
+type: software
+license: MIT
+repository-code: "https://github.com/kkirchheim/adversarial-nesy"
+doi: "10.5281/zenodo.25343695"
+authors:
+  - family-names: Kirchheim
+    given-names: Konstantin
+    affiliation: Otto-von-Guericke University Magdeburg
+    orcid: "https://orcid.org/0000-0001-5819-7692"
+  - family-names: Patel
+    given-names: Taneeshk
+    affiliation: Otto-von-Guericke University Magdeburg
+    orcid: "https://orcid.org/0009-0000-7968-6858"
+  - family-names: Ortmeier
+    given-names: Frank
+    affiliation: Otto-von-Guericke University Magdeburg
+    orcid: "https://orcid.org/0000-0001-6186-4142"
+preferred-citation:
+  type: conference-paper
+  title: "Reasoning as Defense and Attack Surface: Neuro-Symbolic OOD Detection for Traffic Signs"
+  authors:
+    - family-names: Kirchheim
+      given-names: Konstantin
+      affiliation: Otto-von-Guericke University Magdeburg
+      orcid: "https://orcid.org/0000-0001-5819-7692"
+    - family-names: Patel
+      given-names: Taneeshk
+      affiliation: Otto-von-Guericke University Magdeburg
+      orcid: "https://orcid.org/0009-0000-7968-6858"
+    - family-names: Ortmeier
+      given-names: Frank
+      affiliation: Otto-von-Guericke University Magdeburg
+      orcid: "https://orcid.org/0000-0001-6186-4142"
+  conference:
+    name: "IEEE Conference on Secure and Trustworthy Machine Learning (SaTML 2027)"
+  year: 2027

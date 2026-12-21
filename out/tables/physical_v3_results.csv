@@ -1,0 +1,213 @@
+Panel,Condition,Arch,Group,Metric,Value
+effectiveness,Physical,ResNet-18,-,Clean accuracy,0.8558139801025391
+effectiveness,Physical,ResNet-18,-,Untargeted ASR,0.8418604731559753
+effectiveness,Physical,ResNet-18,-,Targeted ASR,0.5116279125213623
+effectiveness,Physical,ResNet-18,-,Logic-OOD hard TPR,0.4651162922382355
+effectiveness,Physical,ResNet-18,-,Logic-OOD hard FPR,0.041860464960336685
+pairing,Physical,ResNet-18,different_attribute,N,130.0
+pairing,Physical,ResNet-18,different_attribute,Successes,110.0
+pairing,Physical,ResNet-18,different_attribute,Flagged successes,70.0
+pairing,Physical,ResNet-18,different_attribute,Untargeted ASR,0.8461538461538461
+pairing,Physical,ResNet-18,different_attribute,Targeted ASR,0.4153846153846154
+pairing,Physical,ResNet-18,different_attribute,Flagged given success,0.6363636363636364
+pairing,Physical,ResNet-18,same_attribute,N,35.0
+pairing,Physical,ResNet-18,same_attribute,Successes,28.0
+pairing,Physical,ResNet-18,same_attribute,Flagged successes,0.0
+pairing,Physical,ResNet-18,same_attribute,Untargeted ASR,0.8
+pairing,Physical,ResNet-18,same_attribute,Targeted ASR,0.7428571428571429
+pairing,Physical,ResNet-18,same_attribute,Flagged given success,0.0
+pairing,Physical,ResNet-18,same_shape_diff_color,N,50.0
+pairing,Physical,ResNet-18,same_shape_diff_color,Successes,43.0
+pairing,Physical,ResNet-18,same_shape_diff_color,Flagged successes,29.0
+pairing,Physical,ResNet-18,same_shape_diff_color,Untargeted ASR,0.86
+pairing,Physical,ResNet-18,same_shape_diff_color,Targeted ASR,0.6
+pairing,Physical,ResNet-18,same_shape_diff_color,Flagged given success,0.6744186046511628
+distance,Physical,ResNet-18,0,Detection Rate,0.5277777777777778
+distance,Physical,ResNet-18,1,Detection Rate,0.5675675675675675
+distance,Physical,ResNet-18,2,Detection Rate,0.5277777777777778
+distance,Physical,ResNet-18,3,Detection Rate,0.5588235294117647
+distance,Physical,ResNet-18,4,Detection Rate,0.5526315789473685
+effectiveness,Physical,WideResNet-40,-,Clean accuracy,0.9069767594337463
+effectiveness,Physical,WideResNet-40,-,Untargeted ASR,0.36279070377349854
+effectiveness,Physical,WideResNet-40,-,Targeted ASR,0.041860464960336685
+effectiveness,Physical,WideResNet-40,-,Logic-OOD hard TPR,0.1534883677959442
+effectiveness,Physical,WideResNet-40,-,Logic-OOD hard FPR,0.041860464960336685
+pairing,Physical,WideResNet-40,different_attribute,N,130.0
+pairing,Physical,WideResNet-40,different_attribute,Successes,54.0
+pairing,Physical,WideResNet-40,different_attribute,Flagged successes,24.0
+pairing,Physical,WideResNet-40,different_attribute,Untargeted ASR,0.4153846153846154
+pairing,Physical,WideResNet-40,different_attribute,Targeted ASR,0.0
+pairing,Physical,WideResNet-40,different_attribute,Flagged given success,0.4444444444444444
+pairing,Physical,WideResNet-40,same_attribute,N,35.0
+pairing,Physical,WideResNet-40,same_attribute,Successes,10.0
+pairing,Physical,WideResNet-40,same_attribute,Flagged successes,5.0
+pairing,Physical,WideResNet-40,same_attribute,Untargeted ASR,0.2857142857142857
+pairing,Physical,WideResNet-40,same_attribute,Targeted ASR,0.14285714285714285
+pairing,Physical,WideResNet-40,same_attribute,Flagged given success,0.5
+pairing,Physical,WideResNet-40,same_shape_diff_color,N,50.0
+pairing,Physical,WideResNet-40,same_shape_diff_color,Successes,14.0
+pairing,Physical,WideResNet-40,same_shape_diff_color,Flagged successes,3.0
+pairing,Physical,WideResNet-40,same_shape_diff_color,Untargeted ASR,0.28
+pairing,Physical,WideResNet-40,same_shape_diff_color,Targeted ASR,0.08
+pairing,Physical,WideResNet-40,same_shape_diff_color,Flagged given success,0.21428571428571427
+distance,Physical,WideResNet-40,0,Detection Rate,0.5294117647058824
+distance,Physical,WideResNet-40,1,Detection Rate,0.4117647058823529
+distance,Physical,WideResNet-40,2,Detection Rate,0.3125
+distance,Physical,WideResNet-40,3,Detection Rate,0.38461538461538464
+distance,Physical,WideResNet-40,4,Detection Rate,0.4
+effectiveness,Digital,ResNet-18,-,Clean accuracy,0.9767441749572754
+effectiveness,Digital,ResNet-18,-,Untargeted ASR,1.0
+effectiveness,Digital,ResNet-18,-,Targeted ASR,1.0
+effectiveness,Digital,ResNet-18,-,Logic-OOD hard TPR,0.7674418687820435
+effectiveness,Digital,ResNet-18,-,Logic-OOD hard FPR,0.0
+effectiveness,Digital,ResNet-18,-,Perturbation area,0.026071947067975998
+effectiveness,Digital,WideResNet-40,-,Clean accuracy,1.0
+effectiveness,Digital,WideResNet-40,-,Untargeted ASR,0.20930232107639313
+effectiveness,Digital,WideResNet-40,-,Targeted ASR,0.023255813866853714
+effectiveness,Digital,WideResNet-40,-,Logic-OOD hard TPR,0.023255813866853714
+effectiveness,Digital,WideResNet-40,-,Logic-OOD hard FPR,0.0
+effectiveness,Digital,WideResNet-40,-,Perturbation area,0.026071947067975998
+detection,Physical,ResNet-18,Logic-OOD,AUROC,0.9550155790202526
+detection,Physical,ResNet-18,Logic-OOD,AUROC_lo,0.9373144581962957
+detection,Physical,ResNet-18,Logic-OOD,AUROC_hi,0.9707898779643414
+detection,Physical,ResNet-18,Logic-OOD,FPR95TPR,0.1926605504587156
+detection,Physical,ResNet-18,MSP,AUROC,0.9185130690669898
+detection,Physical,ResNet-18,MSP,AUROC_lo,0.8912914358663666
+detection,Physical,ResNet-18,MSP,AUROC_hi,0.9449768478449022
+detection,Physical,ResNet-18,MSP,FPR95TPR,0.23853211009174313
+detection,Physical,ResNet-18,GEN,AUROC,0.9252423403150425
+detection,Physical,ResNet-18,GEN,AUROC_lo,0.9002066383936299
+detection,Physical,ResNet-18,GEN,AUROC_hi,0.9483312056430674
+detection,Physical,ResNet-18,GEN,FPR95TPR,0.24770642201834864
+detection,Physical,ResNet-18,EBO,AUROC,0.9241821014367319
+detection,Physical,ResNet-18,EBO,AUROC_lo,0.8992529643413537
+detection,Physical,ResNet-18,EBO,AUROC_hi,0.9472055132421673
+detection,Physical,ResNet-18,EBO,FPR95TPR,0.26146788990825687
+detection,Physical,ResNet-18,Ensemble,AUROC,0.9275359182966938
+detection,Physical,ResNet-18,Ensemble,AUROC_lo,0.9018067335987536
+detection,Physical,ResNet-18,Ensemble,AUROC_hi,0.9520101263631642
+detection,Physical,ResNet-18,Ensemble,FPR95TPR,0.23394495412844038
+detection,Physical,ResNet-18,MLN-OOD,AUROC,0.9236844382897698
+detection,Physical,ResNet-18,MLN-OOD,AUROC_lo,0.9002077202700364
+detection,Physical,ResNet-18,MLN-OOD,AUROC_hi,0.945626514626969
+detection,Physical,ResNet-18,MLN-OOD,FPR95TPR,0.3577981651376147
+detection,Physical,ResNet-18,Mahalanobis,AUROC,0.8779210662973862
+detection,Physical,ResNet-18,Mahalanobis,AUROC_lo,0.8434146183140038
+detection,Physical,ResNet-18,Mahalanobis,AUROC_hi,0.9101620650856846
+detection,Physical,ResNet-18,Mahalanobis,FPR95TPR,0.3577981651376147
+detection,Physical,ResNet-18,KD,AUROC,0.8941492123939763
+detection,Physical,ResNet-18,KD,AUROC_lo,0.8621684048814263
+detection,Physical,ResNet-18,KD,AUROC_hi,0.9239668080318505
+detection,Physical,ResNet-18,KD,FPR95TPR,0.37155963302752293
+detection,Physical,ResNet-18,Feature Squeezing,AUROC,0.8745239743811667
+detection,Physical,ResNet-18,Feature Squeezing,AUROC_lo,0.8378700017310022
+detection,Physical,ResNet-18,Feature Squeezing,AUROC_hi,0.9117659468582309
+detection,Physical,ResNet-18,Feature Squeezing,FPR95TPR,0.2889908256880734
+detection,Physical,WideResNet-40,Logic-OOD,AUROC,0.9566480206540446
+detection,Physical,WideResNet-40,Logic-OOD,AUROC_lo,0.937853454634866
+detection,Physical,WideResNet-40,Logic-OOD,AUROC_hi,0.973906979960659
+detection,Physical,WideResNet-40,Logic-OOD,FPR95TPR,0.1927710843373494
+detection,Physical,WideResNet-40,MSP,AUROC,0.9232235062699778
+detection,Physical,WideResNet-40,MSP,AUROC_lo,0.8961419658224736
+detection,Physical,WideResNet-40,MSP,AUROC_hi,0.9477209859847554
+detection,Physical,WideResNet-40,MSP,FPR95TPR,0.35843373493975905
+detection,Physical,WideResNet-40,GEN,AUROC,0.9196889599213179
+detection,Physical,WideResNet-40,GEN,AUROC_lo,0.8898450946643718
+detection,Physical,WideResNet-40,GEN,AUROC_hi,0.9466460228669782
+detection,Physical,WideResNet-40,GEN,FPR95TPR,0.32831325301204817
+detection,Physical,WideResNet-40,EBO,AUROC,0.9120666338824687
+detection,Physical,WideResNet-40,EBO,AUROC_lo,0.8791753749692649
+detection,Physical,WideResNet-40,EBO,AUROC_hi,0.9408355360216376
+detection,Physical,WideResNet-40,EBO,FPR95TPR,0.4006024096385542
+detection,Physical,WideResNet-40,Ensemble,AUROC,0.9332431767887879
+detection,Physical,WideResNet-40,Ensemble,AUROC_lo,0.9080065158593558
+detection,Physical,WideResNet-40,Ensemble,AUROC_hi,0.9566372633390705
+detection,Physical,WideResNet-40,Ensemble,FPR95TPR,0.3644578313253012
+detection,Physical,WideResNet-40,MLN-OOD,AUROC,0.8917506761740841
+detection,Physical,WideResNet-40,MLN-OOD,AUROC_lo,0.8593511802311287
+detection,Physical,WideResNet-40,MLN-OOD,AUROC_hi,0.9224582001475289
+detection,Physical,WideResNet-40,MLN-OOD,FPR95TPR,0.3433734939759036
+detection,Physical,WideResNet-40,Mahalanobis,AUROC,0.8136525694615195
+detection,Physical,WideResNet-40,Mahalanobis,AUROC_lo,0.7720348229653307
+detection,Physical,WideResNet-40,Mahalanobis,AUROC_hi,0.8515544320137693
+detection,Physical,WideResNet-40,Mahalanobis,FPR95TPR,0.3433734939759036
+detection,Physical,WideResNet-40,KD,AUROC,0.9395131546594542
+detection,Physical,WideResNet-40,KD,AUROC_lo,0.9179063191541676
+detection,Physical,WideResNet-40,KD,AUROC_hi,0.959252059257438
+detection,Physical,WideResNet-40,KD,FPR95TPR,0.1536144578313253
+detection,Physical,WideResNet-40,Feature Squeezing,AUROC,0.9128964838947627
+detection,Physical,WideResNet-40,Feature Squeezing,AUROC_lo,0.8860930968773051
+detection,Physical,WideResNet-40,Feature Squeezing,AUROC_hi,0.9388116240472092
+detection,Physical,WideResNet-40,Feature Squeezing,FPR95TPR,0.28313253012048195
+detection,Digital,ResNet-18,Logic-OOD,AUROC,0.9891774891774893
+detection,Digital,ResNet-18,Logic-OOD,AUROC_lo,0.9686147186147186
+detection,Digital,ResNet-18,Logic-OOD,AUROC_hi,1.0
+detection,Digital,ResNet-18,Logic-OOD,FPR95TPR,0.047619047619047616
+detection,Digital,ResNet-18,MSP,AUROC,0.9816017316017315
+detection,Digital,ResNet-18,MSP,AUROC_lo,0.9567099567099567
+detection,Digital,ResNet-18,MSP,AUROC_hi,0.9983766233766234
+detection,Digital,ResNet-18,MSP,FPR95TPR,0.07142857142857142
+detection,Digital,ResNet-18,GEN,AUROC,0.9794372294372294
+detection,Digital,ResNet-18,GEN,AUROC_lo,0.9534632034632035
+detection,Digital,ResNet-18,GEN,AUROC_hi,0.9967532467532467
+detection,Digital,ResNet-18,GEN,FPR95TPR,0.09523809523809523
+detection,Digital,ResNet-18,EBO,AUROC,0.9778138528138529
+detection,Digital,ResNet-18,EBO,AUROC_lo,0.9507575757575758
+detection,Digital,ResNet-18,EBO,AUROC_hi,0.9956709956709957
+detection,Digital,ResNet-18,EBO,FPR95TPR,0.09523809523809523
+detection,Digital,ResNet-18,Ensemble,AUROC,0.9886363636363636
+detection,Digital,ResNet-18,Ensemble,AUROC_lo,0.9675324675324676
+detection,Digital,ResNet-18,Ensemble,AUROC_hi,1.0
+detection,Digital,ResNet-18,Ensemble,FPR95TPR,0.047619047619047616
+detection,Digital,ResNet-18,MLN-OOD,AUROC,0.9794372294372296
+detection,Digital,ResNet-18,MLN-OOD,AUROC_lo,0.9491341991341992
+detection,Digital,ResNet-18,MLN-OOD,AUROC_hi,0.9994588744588745
+detection,Digital,ResNet-18,MLN-OOD,FPR95TPR,0.14285714285714285
+detection,Digital,ResNet-18,Mahalanobis,AUROC,0.9767316017316017
+detection,Digital,ResNet-18,Mahalanobis,AUROC_lo,0.9458874458874459
+detection,Digital,ResNet-18,Mahalanobis,AUROC_hi,0.9967532467532467
+detection,Digital,ResNet-18,Mahalanobis,FPR95TPR,0.14285714285714285
+detection,Digital,ResNet-18,KD,AUROC,0.975108225108225
+detection,Digital,ResNet-18,KD,AUROC_lo,0.9420995670995671
+detection,Digital,ResNet-18,KD,AUROC_hi,0.9967532467532467
+detection,Digital,ResNet-18,KD,FPR95TPR,0.21428571428571427
+detection,Digital,ResNet-18,Feature Squeezing,AUROC,0.9983766233766235
+detection,Digital,ResNet-18,Feature Squeezing,AUROC_lo,0.9935064935064936
+detection,Digital,ResNet-18,Feature Squeezing,AUROC_hi,1.0
+detection,Digital,ResNet-18,Feature Squeezing,FPR95TPR,0.023809523809523808
+detection,Digital,WideResNet-40,Logic-OOD,AUROC,0.922077922077922
+detection,Digital,WideResNet-40,Logic-OOD,AUROC_lo,0.8296897546897547
+detection,Digital,WideResNet-40,Logic-OOD,AUROC_hi,0.9855699855699855
+detection,Digital,WideResNet-40,Logic-OOD,FPR95TPR,0.38961038961038963
+detection,Digital,WideResNet-40,MSP,AUROC,0.9235209235209236
+detection,Digital,WideResNet-40,MSP,AUROC_lo,0.834054834054834
+detection,Digital,WideResNet-40,MSP,AUROC_hi,0.9855699855699855
+detection,Digital,WideResNet-40,MSP,FPR95TPR,0.37662337662337664
+detection,Digital,WideResNet-40,GEN,AUROC,0.9004329004329004
+detection,Digital,WideResNet-40,GEN,AUROC_lo,0.7662337662337663
+detection,Digital,WideResNet-40,GEN,AUROC_hi,0.9884559884559885
+detection,Digital,WideResNet-40,GEN,FPR95TPR,0.5714285714285714
+detection,Digital,WideResNet-40,EBO,AUROC,0.8932178932178931
+detection,Digital,WideResNet-40,EBO,AUROC_lo,0.7445887445887446
+detection,Digital,WideResNet-40,EBO,AUROC_hi,0.9884559884559885
+detection,Digital,WideResNet-40,EBO,FPR95TPR,0.6493506493506493
+detection,Digital,WideResNet-40,Ensemble,AUROC,0.922077922077922
+detection,Digital,WideResNet-40,Ensemble,AUROC_lo,0.8296897546897547
+detection,Digital,WideResNet-40,Ensemble,AUROC_hi,0.9855699855699855
+detection,Digital,WideResNet-40,Ensemble,FPR95TPR,0.38961038961038963
+detection,Digital,WideResNet-40,MLN-OOD,AUROC,0.9105339105339105
+detection,Digital,WideResNet-40,MLN-OOD,AUROC_lo,0.810930735930736
+detection,Digital,WideResNet-40,MLN-OOD,AUROC_hi,0.9783549783549783
+detection,Digital,WideResNet-40,MLN-OOD,FPR95TPR,0.37662337662337664
+detection,Digital,WideResNet-40,Mahalanobis,AUROC,0.9105339105339105
+detection,Digital,WideResNet-40,Mahalanobis,AUROC_lo,0.810930735930736
+detection,Digital,WideResNet-40,Mahalanobis,AUROC_hi,0.9783549783549783
+detection,Digital,WideResNet-40,Mahalanobis,FPR95TPR,0.37662337662337664
+detection,Digital,WideResNet-40,KD,AUROC,0.948051948051948
+detection,Digital,WideResNet-40,KD,AUROC_lo,0.8816738816738817
+detection,Digital,WideResNet-40,KD,AUROC_hi,0.9927849927849928
+detection,Digital,WideResNet-40,KD,FPR95TPR,0.23376623376623376
+detection,Digital,WideResNet-40,Feature Squeezing,AUROC,0.924963924963925
+detection,Digital,WideResNet-40,Feature Squeezing,AUROC_lo,0.834054834054834
+detection,Digital,WideResNet-40,Feature Squeezing,AUROC_hi,0.9870490620490618
+detection,Digital,WideResNet-40,Feature Squeezing,FPR95TPR,0.35064935064935066

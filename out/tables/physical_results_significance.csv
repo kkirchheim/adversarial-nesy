@@ -1,0 +1,5 @@
+src,arm,cond,bb,ref,best_group,bold,underline,p_max,n_boot,p_values
+v3,,Physical,RN,Logic-OOD,Logic-OOD,1,,0.0,10000,MSP=0;GEN=0;EBO=0;Mahalanobis=0;KD=0;Feature Squeezing=0;MLN-OOD=0;Ensemble=0
+b1,detection_evasion,Physical,RN,GEN,GEN,0,GEN+Ensemble+Logic-OOD,0.8256,10000,MSP=0.036;EBO=0.011;Mahalanobis=0;KD=0.0144;Feature Squeezing=0;MLN-OOD=0.001;Ensemble=0.4584;Logic-OOD=0.8256
+b1,untargeted_evasion,Physical,RN,Logic-OOD,Logic-OOD,0,GEN+KD+MLN-OOD+Logic-OOD,0.0788,10000,MSP=0;GEN=0.0652;EBO=0.0362;Mahalanobis=0.0124;KD=0.0714;Feature Squeezing=0;MLN-OOD=0.0788;Ensemble=0
+b1,concept_inconsistency,Physical,RN,Feature Squeezing,MSP+Feature Squeezing,0,MSP+GEN+Feature Squeezing,0.911,10000,MSP=0.911;GEN=0.0588;EBO=0.0396;Mahalanobis=0;KD=0;MLN-OOD=0;Ensemble=0.001;Logic-OOD=0
